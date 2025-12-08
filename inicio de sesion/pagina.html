@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión - Fútbol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+<div class="fondo">
+    <div class="login-container">
+
+        <h2 class="login-title">Inicio de sesión</h2>
+        <h1>Bienvenido</h1>
+        <p class="welcome-message">Inicia sesión para continuar</p>
+
+        <div class="form-content">
+
+            <div class="credentials-section">
+                <label for="email">Correo electrónico</label>
+                <input id="email" type="email" placeholder="Ingresa tu email">
+
+                <label for="password">Contraseña</label>
+                <div class="password-wrapper">
+                    <input id="password" type="password" placeholder="Ingresa tu contraseña">
+                </div>
+
+                <p class="forgot-password"><a href="#">¿Olvidaste tu contraseña?</a></p>
+
+                <button class="login-button">Iniciar Sesión</button>
+
+                <p class="register-link">
+                    ¿No tenés cuenta? <a href="../formulario/index.html">Registrate aquí</a>
+                </p>
+            </div>
+
+            <div class="social-login-wrapper">
+
+                <p class="divider-section">O continúa con...</p>
+
+                <div class="social-login-section">
+                    <button class="social-button"><img src="assets/Google.png"> Google</button>
+                    <button class="social-button"><img src="assets/Facebook.png"> Facebook</button>
+                    <button class="social-button"><img src="assets/Apple.png"> Apple</button>
+                    <button class="social-button"><img src="assets/X.png"> X (Twitter)</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+// El script ahora encuentra 'togglePassword'
+const pass = document.getElementById("password");
+document.getElementById("togglePassword").onclick = () => {
+    pass.type = pass.type === "password" ? "text" : "password";
+};
+</script>
+
+</body>
+<script type="module" src="js/logica.js"></script>
+</html>
