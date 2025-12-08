@@ -1,0 +1,102 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <title>Tienda</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+        
+<div class="tienda"> 
+    <h1>Tienda</h1> 
+    <p class="sub">elegí lo que más te guste</p> 
+        
+    <h2 class="titulo-sobres">Sobres</h2> 
+    <div class="productos sobres"> 
+            
+        <div class="card"> 
+            <img src="assets/sobre plateado.jpg" alt="Sobre plateado"> 
+            <p class="cantidad-sobres">x1</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$9.000</strong> 
+        </div> 
+            
+        <div class="card"> 
+            <img src="assets/sobre dorado.png" alt="Sobre dorado x3"> 
+            <p class="cantidad-sobres">x3</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$25.000</strong> 
+        </div> 
+            
+        <div class="card"> 
+            <img src="assets/sobre dorado.png" alt="Sobre dorado"> 
+            <p class="cantidad-sobres">x1</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$20.000</strong> 
+        </div> 
+            
+        <div class="card"> 
+            <img src="assets/sobre dorado.png" alt="Sobre dorado x3"> 
+            <p class="cantidad-sobres">x3</p> 
+            <button>Añadir al carrito</button>
+            <strong>$50.000</strong> 
+        </div> 
+    </div> 
+        
+    <h2 class="titulo-giros">Giros</h2> 
+    <div class="productos giros"> 
+            
+        <div class="card"> 
+            <img src="assets/ruleta.png" alt="Ruleta"> 
+            <p class="cantidad-giros">x1</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$1.000</strong> 
+        </div> 
+            
+        <div class="card"> 
+            <img src="assets/ruleta.png" alt="Ruleta"> 
+            <p class="cantidad-giros">x2</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$2.000</strong> 
+        </div>
+
+        <div class="card"> 
+            <img src="assets/ruleta.png" alt="Ruleta"> 
+            <p class="cantidad-giros">x5</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$5.000</strong> 
+        </div> 
+                
+        <div class="card"> 
+            <img src="assets/ruleta.png" alt="Ruleta"> 
+            <p class="cantidad-giros">x10</p> 
+            <button>Añadir al carrito</button> 
+            <strong>$10.000</strong> 
+        </div>
+    </div> 
+                 
+    <p id="contador">Artículos seleccionados (0)</p> 
+    <button class="finalizar">Finalizar compra</button> 
+</div>
+
+<script> 
+let total = 0;
+const contador = document.getElementById("contador");
+const botonFinalizar = document.querySelector(".finalizar");
+
+document.querySelectorAll(".card button").forEach(btn => { 
+    btn.addEventListener("click", () => { 
+        total++; 
+        contador.textContent = `Artículos seleccionados (${total})`;
+    }); 
+});
+
+// Reiniciar contador al finalizar compra
+botonFinalizar.addEventListener("click", () => {
+    total = 0;
+    contador.textContent = "Artículos seleccionados (0)";
+});
+</script>
+
+</body>
+</html>
